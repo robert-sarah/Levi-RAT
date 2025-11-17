@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Quasar.sln (Release)",
+			"type": "shell",
+			"command": "msbuild Quasar.sln /p:Configuration=Release",
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build"
+		}
+	]
+}
